@@ -1,4 +1,4 @@
-.sidebar:not(.theme-dark *) {
+.sidebar {
     background: #303540!important
 }
 
@@ -18,50 +18,50 @@
     background: #e6e8ec!important
 }
 
-.argo-button--base:not(.theme-dark *) {
+.argo-button--base {
     color: #FFFFFF!important;
     background: #64747e!important
 }
 
-.argo-button--base:not(.theme-dark *):hover {
+.argo-button--base:hover {
     opacity: 0.8!important
 }
 
-.argo-button--base:not(.theme-dark *):focus {
+.argo-button--base:focus {
     border-color: #FFFFFF!important
 }
 
-.argo-button--base-o:not(.theme-dark *) {
+.argo-button--base-o {
     color: #64747e!important;
     box-shadow: inset 0 0 0 1px #64747e!important
 }
 
-.argo-button--base-o:not(.theme-dark *):hover {
+.argo-button--base-o:hover {
     color: #fff!important;
     background-color: #64747e!important
 }
 
-.argo-button--base-o:not(.theme-dark *):focus {
+.argo-button--base-o:focus {
     color: #fff!important;
     background-color: #64747e!important
 }
 
-.top-bar__title:not(.theme-dark *) {
+.top-bar__title {
     color: #0e62bb!important
 }
 
-a:not(.theme-dark *) {
+a {
     color: #0e62bb!important
 }
 
-.settings-overview__redirect-panel__title:not(.theme-dark *) {
+.settings-overview__redirect-panel__title {
     color: #0e62bb!important
 }
 
-.selected:not(.theme-dark *) {
+.selected {
     color: #0e62bb!important
 }
 
-.tabs__indicator:not(.theme-dark *) {
+.tabs__indicator {
     background: #0e62bb!important
 }
