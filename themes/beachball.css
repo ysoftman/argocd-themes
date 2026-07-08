@@ -1,9 +1,28 @@
 .sidebar {
-    background: #005b37 !important
+    background: #003d25 !important
 }
 
 .nav-bar {
-    background: #005b37 !important
+    background: #003d25 !important
+}
+
+.sidebar__nav-item,
+.sidebar__collapse-button,
+.sidebar__logo-container,
+.sidebar--collapsed .sidebar__filter-button i {
+    color: #a8c8b8 !important
+}
+
+.sidebar__nav-item i {
+    color: #a8c8b8 !important
+}
+
+.sidebar__nav-item--active {
+    color: #fff !important
+}
+
+.sidebar__nav-item--active i {
+    color: #fe733f !important
 }
 
 .page__content-wrapper:not(.theme-dark *) {
