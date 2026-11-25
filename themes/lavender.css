@@ -50,7 +50,10 @@
     color: #390651 !important
 }
 
-a {
+/* Argo CD 3.6+ renders app tiles, list rows and sidebar items as <a> (argo-cd#28005, #28527).
+   Exclude them so the link color does not override their text color.
+   :where() keeps the specificity equal to a plain `a` selector. */
+a:where(:not(.applications-tiles__wrapper, .applications-list__table-row__overlay-link, .applications-list__table-row-name, .cell-link, .sidebar__nav-item)) {
     color: #390651 !important
 }
 
