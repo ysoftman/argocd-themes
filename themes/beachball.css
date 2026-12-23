@@ -1,21 +1,60 @@
+/* Accent color for links, titles and tabs. No single color reaches 4.5:1 contrast
+   on both the light and the dark UI theme, so each one gets its own value. */
+:root {
+    --theme-accent: #01753f
+}
+
+.theme-dark {
+    --theme-accent: #63cc97
+}
+
 .sidebar {
-    background: #005b37 !important
+    background: #0b3b2a !important
 }
 
 .nav-bar {
-    background: #005b37 !important
+    background: #0b3b2a !important
+}
+
+/* Argo CD's default sidebar text (#818d94) is hard to read on the dark background.
+   Inactive items use a lighter tint, one step below white so the active item stands out. */
+.sidebar__nav-item,
+.sidebar__collapse-button,
+.sidebar__logo-container,
+.sidebar--collapsed .sidebar__filter-button i {
+    color: #b4d0c2 !important
+}
+
+.sidebar__nav-item i {
+    color: #b4d0c2 !important
+}
+
+/* Sidebar filter labels (default #818d94, #8fa4b1) follow the menu color. */
+.sidebar .filter,
+.sidebar .filter__header,
+.sidebar .filters-group__title {
+    color: #b4d0c2 !important
+}
+
+/* The active item keeps white text and Argo CD's default orange icon. */
+.sidebar__nav-item--active {
+    color: #fff !important
+}
+
+.sidebar__nav-item--active i {
+    color: #fe733f !important
 }
 
 .page__content-wrapper:not(.theme-dark *) {
-    background: #e0f4ff !important
+    background: #e4ece7 !important
 }
 
 .sliding-panel__header:not(.theme-dark *) {
-    background: #e0f4ff !important
+    background: #e4ece7 !important
 }
 
 .sliding-panel__body:not(.theme-dark *) {
-    background: #e0f4ff !important
+    background: #e4ece7 !important
 }
 
 .argo-button--base {
@@ -47,24 +86,24 @@
 }
 
 .top-bar__title {
-    color: #01894d !important
+    color: var(--theme-accent) !important
 }
 
 /* Argo CD 3.6+ renders app tiles, list rows and sidebar items as <a> (argo-cd#28005, #28527).
    Exclude them so the link color does not override their text color.
    :where() keeps the specificity equal to a plain `a` selector. */
 a:where(:not(.applications-tiles__wrapper, .applications-list__table-row__overlay-link, .applications-list__table-row-name, .cell-link, .sidebar__nav-item)) {
-    color: #01894d !important
+    color: var(--theme-accent) !important
 }
 
 .settings-overview__redirect-panel__title {
-    color: #01894d !important
+    color: var(--theme-accent) !important
 }
 
 .selected {
-    color: #01894d !important
+    color: var(--theme-accent) !important
 }
 
 .tabs__indicator {
-    background: #01894d !important
+    background: var(--theme-accent) !important
 }

@@ -1,26 +1,65 @@
+/* Accent color for links, titles and tabs. No single color reaches 4.5:1 contrast
+   on both the light and the dark UI theme, so each one gets its own value. */
+:root {
+    --theme-accent: #0f62bd
+}
+
+.theme-dark {
+    --theme-accent: #79b4f5
+}
+
 .sidebar {
-    background: #05203c !important
+    background: #12305a !important
 }
 
 .nav-bar {
-    background: #05203c !important
+    background: #12305a !important
+}
+
+/* Argo CD's default sidebar text (#818d94) is hard to read on the dark background.
+   Inactive items use a lighter tint, one step below white so the active item stands out. */
+.sidebar__nav-item,
+.sidebar__collapse-button,
+.sidebar__logo-container,
+.sidebar--collapsed .sidebar__filter-button i {
+    color: #b5c7df !important
+}
+
+.sidebar__nav-item i {
+    color: #b5c7df !important
+}
+
+/* Sidebar filter labels (default #818d94, #8fa4b1) follow the menu color. */
+.sidebar .filter,
+.sidebar .filter__header,
+.sidebar .filters-group__title {
+    color: #b5c7df !important
+}
+
+/* The active item keeps white text and Argo CD's default orange icon. */
+.sidebar__nav-item--active {
+    color: #fff !important
+}
+
+.sidebar__nav-item--active i {
+    color: #fe733f !important
 }
 
 .page__content-wrapper:not(.theme-dark *) {
-    background: #f2eee8 !important
+    background: #e4e9f0 !important
 }
 
 .sliding-panel__header:not(.theme-dark *) {
-    background: #f2eee8 !important
+    background: #e4e9f0 !important
 }
 
 .sliding-panel__body:not(.theme-dark *) {
-    background: #f2eee8 !important
+    background: #e4e9f0 !important
 }
 
 .argo-button--base {
     color: #FFFFFF !important;
-    background: #0f6bcb !important
+    background: #1b74d4 !important
 }
 
 .argo-button--base:hover {
@@ -32,39 +71,39 @@
 }
 
 .argo-button--base-o {
-    color: #0f6bcb !important;
-    box-shadow: inset 0 0 0 1px #0f6bcb !important
+    color: var(--theme-accent) !important;
+    box-shadow: inset 0 0 0 1px var(--theme-accent) !important
 }
 
 .argo-button--base-o:hover {
     color: #fff !important;
-    background-color: #0f6bcb !important
+    background-color: #1b74d4 !important
 }
 
 .argo-button--base-o:focus {
     color: #fff !important;
-    background-color: #0f6bcb !important
+    background-color: #1b74d4 !important
 }
 
 .top-bar__title {
-    color: #0f6bcb !important
+    color: var(--theme-accent) !important
 }
 
 /* Argo CD 3.6+ renders app tiles, list rows and sidebar items as <a> (argo-cd#28005, #28527).
    Exclude them so the link color does not override their text color.
    :where() keeps the specificity equal to a plain `a` selector. */
 a:where(:not(.applications-tiles__wrapper, .applications-list__table-row__overlay-link, .applications-list__table-row-name, .cell-link, .sidebar__nav-item)) {
-    color: #0f6bcb !important
+    color: var(--theme-accent) !important
 }
 
 .settings-overview__redirect-panel__title {
-    color: #0f6bcb !important
+    color: var(--theme-accent) !important
 }
 
 .selected {
-    color: #0f6bcb !important
+    color: var(--theme-accent) !important
 }
 
 .tabs__indicator {
-    background: #0f6bcb !important
+    background: var(--theme-accent) !important
 }
